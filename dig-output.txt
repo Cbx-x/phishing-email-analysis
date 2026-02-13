@@ -1,0 +1,18 @@
+
+; <<>> DiG 9.20.15-2-Debian <<>> -x 10.108.16.142
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 41611
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;142.16.108.10.in-addr.arpa.	IN	PTR
+
+;; AUTHORITY SECTION:
+142.16.108.10.in-addr.arpa. 5	IN	SOA	a.gtld-servers.net. nstld.verisign-grs.com. 1800 1800 900 604800 86400
+
+;; Query time: 14 msec
+;; SERVER: 192.168.218.2#53(192.168.218.2) (UDP)
+;; WHEN: Fri Feb 13 09:24:09 EST 2026
+;; MSG SIZE  rcvd: 120
+

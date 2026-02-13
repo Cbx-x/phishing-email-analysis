@@ -1,0 +1,19 @@
+Return-Path: <bounces-imx+5e5ce38e104e7a339fd4d1d9d61455ecae9f5336@madicetea.me>
+Authentication-Results: mailin037.protonmail.ch; dkim=pass (Good 2048
+Authentication-Results: mailin037.protonmail.ch; dmarc=none (p=none dis=none)
+Authentication-Results: mailin037.protonmail.ch; spf=pass smtp.mailfrom=madicetea.me
+Authentication-Results: mailin037.protonmail.ch; arc=pass smtp.remote-ip=51.255.220.188
+Authentication-Results: mailin037.protonmail.ch; dkim=pass (2048-bit key)
+Authentication-Results: garm.ovh; auth=pass
+Received: from mail30.mxa.infra.improvmx.com (mail30.mxa.infra.improvmx.com
+Received: from 7.mo576.mail-out.ovh.net (7.mo576.mail-out.ovh.net. [46.105.50.32])
+Received: from director7.ghost.mail-out.ovh.net (unknown [10.108.16.142]) by
+Received: from ghost-submission-6684bf9d7b-b958g (unknown [10.110.208.79]) by
+Received: from nunabar.fr ([37.59.142.95]) by ghost-submission-6684bf9d7b-b958g with
+Arc-Authentication-Results: i=1; mx1.improvmx.com; spf=fail (improvmx.com: domain of
+From: "Arbitrum" <Foundation@paket2.com>
+ R_SPF_ALLOW(-0.20)[+ip4:51.255.220.160/27];
+ R_DKIM_ALLOW(-0.20)[improvmx-mails.com:s=dkimprovmx1];
+ ipnet:51.254.0.0/15, country:FR]; DMARC_NA(0.00)[paket2.com]; DKIM_MIXED(0.00)[];
+ TO_DN_NONE(0.00)[]; R_DKIM_REJECT(0.00)[pokerheatnews.com:s=scph0318];
+ DKIM_TRACE(0.00)[improvmx-mails.com:+,pokerheatnews.com:-];
